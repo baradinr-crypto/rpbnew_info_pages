@@ -13,6 +13,7 @@ Hello! I'm Randall Piedra. Check out my repos
 | Project Name       | Web Pages
 |--------------------|----------------------------------------------------------------|
 | rpbnew-backend-prod  |[Webpage](no pages)|
+| rpbnew-frontend-prod  |[Webpage](no pages)|
 | rpbnew-infra-prod  |[Webpage](https://baradinr-crypto.github.io/rpbnew-infra-prod/)|
 
 
